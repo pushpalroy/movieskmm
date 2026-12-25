@@ -42,7 +42,7 @@ jobs:
       run: chmod +x gradlew
 
     # Caching gradle packages
-    - uses: actions/cache@v3
+    - uses: actions/cache@v6
       name: Cache Gradle for quicker builds
       id: caching_gradle
       with:
